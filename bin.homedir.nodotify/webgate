@@ -1,4 +1,4 @@
 #!/bin/bash
 cd $HOME/projekte/hcc
 source env.sh
-cd $HOME/projekte/hcc/hcc-utils
+cd $HOME/projekte/hcc/webgate
