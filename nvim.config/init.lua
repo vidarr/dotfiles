@@ -351,4 +351,3 @@ if vim.fn.exists(":GuiFont") == 2 or vim.g.neovim_qt then
 end
 
 vim.opt.autowriteall = true
-require("autoformat")
